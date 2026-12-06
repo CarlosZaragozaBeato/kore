@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Kore" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#F8FAFC</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#0066FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
